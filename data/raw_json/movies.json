@@ -1,0 +1,28 @@
+{
+  "movies": [
+    {
+      "id": 13,
+      "title": "Forrest Gump",
+      "release_date": "1994-06-23",
+      "vote_average": 8.5,
+      "vote_count": 27000,
+      "genres": ["Drama", "Romance"],
+      "budget": 55000000,
+      "revenue": 677387716,
+      "overview": "A kind-hearted man witnesses and influences several defining historical events.",
+      "popularity": 79.4
+    },
+    {
+      "id": 680,
+      "title": "Pulp Fiction",
+      "release_date": "1994-09-10",
+      "vote_average": 8.5,
+      "vote_count": 28500,
+      "genres": ["Crime", "Drama"],
+      "budget": 8000000,
+      "revenue": 213900000,
+      "overview": "Interwoven stories of crime and consequence in Los Angeles.",
+      "popularity": 88.9
+    }
+  ]
+}

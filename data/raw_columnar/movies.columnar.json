@@ -1,0 +1,23 @@
+{
+  "columns": {
+    "movie_id": [680, 13, 238],
+    "title": ["Pulp Fiction", "Forrest Gump", "The Godfather"],
+    "release_date": ["1994-09-10", "1994-06-23", "1972-03-14"],
+    "vote_average": [8.5, 8.5, 8.7],
+    "vote_count": [28500, 28000, 22000],
+    "genres": [
+      ["Crime", "Drama"],
+      ["Comedy", "Drama", "Romance"],
+      ["Crime", "Drama"]
+    ],
+    "budget": [8000000, 55000000, 6000000],
+    "revenue": [213900000, 678226465, 245066411],
+    "overview": [
+      "Interwoven Los Angeles crime stories with sharp dialogue and nonlinear structure.",
+      "A gentle man witnesses decades of American history while following his heart.",
+      "The aging patriarch of a crime dynasty transfers control to his reluctant son."
+    ],
+    "poster_path": ["/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg", "/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg", "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg"],
+    "popularity": [94.1, 88.4, 109.6]
+  }
+}

@@ -1,0 +1,4 @@
+{"review_id":"stream-00000001","movie_title":"Forrest Gump","review_text":"Warm, moving and carried by a memorable lead performance.","sentiment_true":"positive"}
+{"review_id":"stream-00000002","movie_title":"Forrest Gump","review_text":"The sentimentality is heavy and some sections feel too neat.","sentiment_true":"negative"}
+{"review_id":"stream-00000003","movie_title":"Pulp Fiction","review_text":"Sharp dialogue, bold structure and excellent performances.","sentiment_true":"positive"}
+{"review_id":"stream-00000004","movie_title":"Pulp Fiction","review_text":"The nonlinear style can feel self-indulgent and uneven.","sentiment_true":"negative"}

@@ -1,0 +1,10 @@
+.git
+.direnv
+.codex
+.agents
+node_modules
+dashboard/node_modules
+dashboard/dist
+ml/model/*.json
+npm-debug.log
+.env

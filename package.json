@@ -1,0 +1,47 @@
+{
+  "name": "movie-analytics",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:api": "node server/index.js",
+    "ingest:tmdb": "node ingestion/tmdb_ingest.js",
+    "ingest:json": "node ingestion/json_ingest.js",
+    "ingest:columnar": "node ingestion/columnar_ingest.js",
+    "ingest:csv": "node ingestion/csv_ingest.js",
+    "ingest:stream": "node ingestion/stream_ingest.js",
+    "ingest:pdf": "node ingestion/pdf_ingest.js",
+    "pipeline": "node scripts/run_pipeline.js",
+    "pipeline:tmdb": "node scripts/run_pipeline.js --tmdb",
+    "db:up": "docker compose up -d postgres",
+    "transform": "node transformation/run_transform.js",
+    "train:sentiment": "node ml/train_sentiment.js",
+    "apply:sentiment": "node ml/apply_sentiment.js",
+    "db:bootstrap": "node scripts/bootstrap_db.js"
+  },
+  "workspaces": [
+    "dashboard"
+  ],
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cors": "^2.8.5",
+    "csv-parser": "^3.2.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "ml-naivebayes": "^4.0.0",
+    "natural": "^8.1.0",
+    "node-cron": "^4.2.1",
+    "pdf-parse": "^1.1.1",
+    "pg": "^8.16.3"
+  },
+  "version": "1.0.0",
+  "description": "End-to-end MVP for TMDB ingestion, PostgreSQL storage, transformation jobs, sentiment scoring, an Express API, and a React dashboard.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@openai/codex": "^0.140.0"
+  }
+}

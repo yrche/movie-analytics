@@ -1,0 +1,9 @@
+movie_title,review_text,sentiment_true
+The Dark Knight,"A tense, beautifully acted thriller with memorable scenes and excellent pacing.",positive
+The Dark Knight,"The movie is far too long and some scenes feel grim just for effect.",negative
+Inception,"A clever and exciting film with a strong emotional payoff.",positive
+Inception,"The story is confusing and the exposition becomes tiring.",negative
+Fight Club,"Dark, sharp and unforgettable with a distinctive style.",positive
+Fight Club,"The tone is unpleasant and the characters are hard to care about.",negative
+The Matrix,"Inventive action and a fascinating science fiction premise.",positive
+The Matrix,"Some dialogue feels stiff and the middle section slows down.",negative
